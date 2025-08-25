@@ -1,0 +1,48 @@
+.all-movies {
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 40px auto;
+}
+
+.one-movie {
+    width: 300px;
+    box-shadow: 0 0 10px 0 rgba(0,0,0,0.5);
+    color: #e5e5e5;
+    border-radius: 10px;
+    margin: 10px 5px;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.5s linear;
+}
+
+.one-movie:hover {
+    box-shadow: 0 0 10px 0 rgba(255,255,255,0.5);
+    transform: scale(1.04);
+}
+
+.one-movie img {
+    height: 170px;
+}
+
+.one-movie h2,
+.one-movie p {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 0.8em;
+}
+
+.button-box {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+

@@ -1,0 +1,13 @@
+.movie-delete-button {
+    color: white;
+    background-color: #e50914;
+    padding: 5px;
+    margin: 5px;
+    cursor: pointer;
+    transition: all 0.5s linear;
+    border-radius: 2px;
+}
+
+.movie-delete-button:hover {
+    background-color:  #f73d46;
+}
